@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="250dp"
+    android:layout_height="280dp"
+    android:layout_gravity="center"
+    android:background="@android:drawable/screen_background_dark_transparent">
+
+
+    <RelativeLayout
+        android:layout_width="250dp"
+        android:layout_height="280dp"
+        android:layout_gravity="center"
+        android:background="@drawable/game_back"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.536" >
+
+        <Button
+            android:id="@+id/puzzel_level_one"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="103dp"
+            android:background="@drawable/level_one" />
+
+        <Button
+            android:id="@+id/puzzel_level_two"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:layout_alignStart="@+id/puzzel_level_one"
+            android:layout_below="@+id/puzzel_level_one"
+            android:background="@drawable/level_two" />
+
+
+        <Button
+            android:id="@+id/close_popup_puzzel"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="10dp"
+            android:layout_toEndOf="@+id/puzzel_level_one"
+            android:background="@drawable/close_icon" />
+
+
+    </RelativeLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

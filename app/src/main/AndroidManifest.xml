@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.dragonappstudio.sorolipi"
+    android:installLocation="auto"
+    android:versionCode="2"
+    android:versionName="2.0">
+
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:smallScreens="true"
+        android:xlargeScreens="true" />
+
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <application
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:icon="@mipmap/logo"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+       <!-- <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-6727476459989996/8080359756"/>-->
+
+      <!--  <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />-->
+
+        <activity
+            android:name=".SplashScreen"
+            android:exported="true"
+            android:screenOrientation="landscape">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.Borno_porichoi"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.Soroborno"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SorochinnoActivity"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.Banjonborno"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SonkhaShikkha"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Game.Hojoborolo"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Game.PuzzelActivity"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Agdumbagdum.Agdumbagdum"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Agdumbagdum.ShobdoGhoton"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Agdumbagdum.AloMeloShobdo"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Agdumbagdum.Shunnosthan"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Flower"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Agdumbagdum.PicbachayActivity"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Agdumbagdum.Bornobachay"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Game.LevelTwo"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Game.LevelThree"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Game.PuzzelTwo"
+            android:screenOrientation="landscape" />
+
+        <service
+            android:name=".SoundService"
+            android:enabled="true"
+            android:exported="false" />
+
+
+
+
+        <activity
+            android:name=".Bornoporichoi.BanjonbornoLikhoni"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.Soroborno_Likhoni"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.Fola"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.FolaExample"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SorocinhoExample"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Mojarchora.MojarChoraActivity"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".GenaralKnowledge.GKActivity"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".GenaralKnowledge.GK_fol"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".GenaralKnowledge.GK_Ful"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".GenaralKnowledge.GK_mach"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".GenaralKnowledge.GK_pakhi"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".GenaralKnowledge.Gk_prani"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".GenaralKnowledge.GK_sabji"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaOne"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaTwo"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaThree"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaFour"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaFive"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaSix"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaSeven"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaEight"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaNine"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaStrat"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".Bornoporichoi.SongkhaChora"
+            android:screenOrientation="landscape" />
+        <activity android:name=".CloseToMojachora"
+            android:screenOrientation="landscape"></activity>
+
+      <!-- <activity
+            android:name="com.google.android.gms.ads.AdActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+            android:theme="@android:style/Theme.Translucent" />-->
+
+
+    </application>
+
+</manifest>

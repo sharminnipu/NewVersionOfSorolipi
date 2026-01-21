@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/horojorolo_back"
+    tools:context="com.dragonappstudio.sorolipi.Game.LevelTwo">
+
+
+    <com.dragonappstudio.sorolipi.GestureDetectGridViewThree
+        android:id="@+id/grid_three"
+        android:layout_width="320dp"
+        android:layout_height="320dp"
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:gravity="center">
+    </com.dragonappstudio.sorolipi.GestureDetectGridViewThree>
+
+    <ImageView
+        android:id="@+id/ovinondon_three"
+        android:layout_width="250dp"
+        android:layout_height="270dp"
+        android:visibility="invisible"
+        android:layout_alignStart="@+id/grid_three"
+        android:layout_below="@+id/level_three_close"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="22dp"
+        app:srcCompat="@drawable/chomotker" />
+
+
+    <Button
+        android:id="@+id/level_three_home"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="7dp"
+        android:background="@drawable/home" />
+
+    <Button
+        android:id="@+id/level_three_close"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginRight="10dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="7dp"
+        android:background="@drawable/close" />
+
+
+</RelativeLayout>

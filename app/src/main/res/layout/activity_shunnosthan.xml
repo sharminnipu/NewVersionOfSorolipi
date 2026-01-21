@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/shobgothon_back"
+    tools:context="com.dragonappstudio.sorolipi.Agdumbagdum.Shunnosthan"
+    tools:layout_editor_absoluteY="25dp">
+
+
+    <RelativeLayout
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/board"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.394"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.488">
+
+        <ImageView
+            android:id="@+id/plus_one"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_above="@+id/plus_three"
+            android:layout_alignStart="@+id/plus_five"
+            android:layout_marginBottom="10dp"
+            app:srcCompat="@drawable/a" />
+
+        <ImageView
+            android:id="@+id/plus_two"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_above="@+id/plus_four"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="20dp"
+            app:srcCompat="@drawable/a" />
+
+        <ImageView
+            android:id="@+id/plus_three"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_alignTop="@+id/plus_five"
+            android:layout_marginStart="14dp"
+            android:layout_toEndOf="@+id/plus_five"
+            app:srcCompat="@drawable/a" />
+
+        <ImageView
+            android:id="@+id/plus_four"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_alignStart="@+id/plus_five"
+            android:layout_below="@+id/plus_five"
+            android:layout_marginTop="16dp"
+            app:srcCompat="@drawable/a" />
+
+        <ImageView
+            android:id="@+id/plus_five"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            app:srcCompat="@drawable/ban_b" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/layout_sunno"
+        android:layout_width="100dp"
+        android:layout_height="300dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/lower"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.876"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.492">
+
+        <ImageView
+            android:id="@+id/plus_option_one"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="18dp"
+            app:srcCompat="@drawable/a" />
+
+        <ImageView
+            android:id="@+id/plus_option_two"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_alignStart="@+id/plus_option_one"
+            android:layout_below="@+id/plus_option_one"
+            android:layout_marginTop="8dp"
+            app:srcCompat="@drawable/a" />
+
+        <ImageView
+            android:id="@+id/plus_option_three"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_alignStart="@+id/plus_option_two"
+            android:layout_below="@+id/plus_option_two"
+            android:layout_marginTop="10dp"
+            app:srcCompat="@drawable/a" />
+
+        <ImageView
+            android:id="@+id/plus_option_four"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+
+            android:layout_alignStart="@+id/plus_option_three"
+            android:layout_below="@+id/plus_option_three"
+            android:layout_marginTop="12dp"
+            app:srcCompat="@drawable/a" />
+    </RelativeLayout>
+    <Button
+        android:id="@+id/sunno_close"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/close"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <Button
+        android:id="@+id/sunno_home"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/home"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <Button
+        android:id="@+id/sunno_previous"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/previous"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <Button
+        android:id="@+id/sunno_next"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/next"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <Button
+        android:id="@+id/sunno_repeat"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/on"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.201" />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
